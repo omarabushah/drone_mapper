@@ -1,0 +1,16 @@
+# Drone Configuration File
+# All distance values in centimeters, angles in degrees
+
+# Drone physical dimensions
+drone_radius: 10
+
+# Movement constraints
+max_rotate: 45
+max_advance: 30
+max_elevate: 30
+
+# Lidar sensor configuration
+lidar_z_min: 20
+lidar_z_max: 120
+lidar_d_spacing: 2.5
+lidar_fovc: 3

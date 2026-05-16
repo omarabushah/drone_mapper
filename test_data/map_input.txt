@@ -1,0 +1,25 @@
+# Map Input File (Reference for simulation)
+# Format: X Y Z value
+# value: 0=empty, 1=occupied
+
+# Wall at x=50
+50 50 100 1
+50 100 100 1
+50 150 100 1
+50 200 100 1
+
+# Wall at x=200
+200 50 100 1
+200 100 100 1
+200 150 100 1
+200 200 100 1
+
+# Obstacle at center
+150 150 100 1
+150 150 150 1
+150 150 50 1
+
+# Vertical shaft
+100 100 50 1
+100 100 100 1
+100 100 150 1
